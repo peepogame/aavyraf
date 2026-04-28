@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Avyra | Project Engine Dashboard</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body style="overflow: hidden;">
+  <div class="app-wrapper fade-up visible">
+    
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <a href="./index.html" style="height: 40px; overflow: hidden; display: flex; align-items: center;">
+        <img src="/public/Avyra__1_-removebg-preview.png" alt="Avyra Logo" style="width: 160px; display: block;">
+      </a>
+      <div style="margin-top: 3rem;">
+        <span class="section-tag" data-orig-text="Navigation">Navigation</span>
+        <ul style="list-style: none;">
+          <li style="margin-bottom: 1rem;"><a href="#" style="color: var(--color-primary); font-weight: 600;" data-orig-text="Main Dashboard">Main Dashboard</a></li>
+          <li style="margin-bottom: 1rem;"><a href="#" data-orig-text="Project Catalog">Project Catalog</a></li>
+          <li style="margin-bottom: 1rem;"><a href="#" data-orig-text="Certifications">Certifications</a></li>
+          <li style="margin-bottom: 1rem; position: relative;">
+            <a href="#" data-orig-text="Messages">Messages</a>
+            <span style="position:absolute; top: 50%; right: 0; transform: translateY(-50%); background: var(--color-accent); color: white; font-size: 0.65rem; padding: 2px 6px; border-radius: 10px; font-weight: bold;">1</span>
+          </li>
+          <li style="margin-bottom: 1rem;"><a href="#" data-orig-text="Account Settings">Account Settings</a></li>
+        </ul>
+      </div>
+      
+      <div style="margin-top: auto;">
+        <div class="lang-switcher" style="margin-bottom: 1rem; padding-left: 0.25rem;">
+          <span class="lang-toggle-btn" style="cursor: pointer; color: var(--color-text); font-size: 0.85rem; font-family: var(--font-heading); font-weight: 600;">🇬🇧 English</span>
+        </div>
+        <ul style="list-style: none; margin-bottom: 1.5rem; opacity: 0.8; font-size: 0.85rem;">
+          <li style="margin-bottom: 0.75rem;"><a href="#" data-orig-text="Help Center">Help Center</a></li>
+          <li><a href="#" style="color: #ef4444;" data-orig-text="Logout">Logout</a></li>
+        </ul>
+        <div style="border-top: 1px solid var(--color-border); padding-top: 1rem; align-items: center; display: flex; gap: 1rem;">
+          <div style="width: 32px; height: 32px; border-radius: 50%; background: var(--color-bg-light); display: flex; align-items: center; justify-content: center; font-size: 0.8rem; font-weight: bold; color: var(--color-primary);">RP</div>
+          <div>
+            <div style="font-weight: 600; font-size: 0.9rem;">Rania P.</div>
+            <div class="mono-text" style="color: var(--color-text-muted); font-size: 0.7rem;">STUDENT_ID_094</div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN DASHBOARD -->
+    <main class="app-main">
+      <header class="app-header">
+        <div>
+          <h1 style="font-size: 2rem; margin-bottom: 0.5rem;" data-orig-text="Student Progress">Student Progress</h1>
+          <p style="opacity: 0.7;" data-orig-text="Track your ongoing projects and find new recommendations.">Track your ongoing projects and find new recommendations.</p>
+        </div>
+        <div style="display: flex; gap: 1.5rem; align-items: center;">
+          <a href="./index.html" class="btn btn-outline" style="font-size: 0.8rem;">← Back to Home</a>
+        </div>
+      </header>
+
+      <div class="dashboard-widgets" style="display: grid; grid-template-columns: 2fr 1fr; gap: 1.5rem; margin-bottom: 3rem;">
+        <!-- Ongoing Project Widget -->
+        <div class="widget-card" style="background: var(--color-bg-white); padding: 1.5rem; border-radius: 12px; border: 1px solid var(--color-border); box-shadow: var(--shadow-sm);">
+          <div style="display: flex; justify-content: space-between; margin-bottom: 1rem;">
+            <h3 style="font-size: 1.1rem; color: var(--color-text);" data-orig-text="Ongoing Project">Ongoing Project</h3>
+            <span class="meta-badge" style="background: #FEF3C7; color: #D97706; border: none; font-size: 0.7rem; padding: 0.2rem 0.5rem;" data-orig-text="In Progress">In Progress</span>
+          </div>
+          <div class="tag-text" style="color: var(--color-accent); margin-bottom: 0.35rem;">MARKETING • UMKM SKINCARE LOKAL</div>
+          <h4 style="font-size: 1.25rem; margin-bottom: 1rem;">Buat Konten Instagram 1 Bulan</h4>
+          
+          <div style="margin-bottom: 0.5rem; display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--color-text-muted);">
+            <span data-orig-text="Completion Progress">Completion Progress</span>
+            <span style="font-weight: bold; color: var(--color-primary);">65%</span>
+          </div>
+          <div style="width: 100%; height: 8px; background: var(--color-bg-light); border-radius: 4px; overflow: hidden; margin-bottom: 1.25rem;">
+            <div style="width: 65%; height: 100%; background: var(--color-primary); border-radius: 4px;"></div>
+          </div>
+          
+          <div style="display: flex; gap: 1.5rem; font-size: 0.85rem; color: var(--color-text-muted);">
+            <span style="display: flex; align-items: center; gap: 0.35rem;"><span data-orig-text="⏱ Deadline:">⏱ Deadline:</span> 3 Days</span>
+            <span style="display: flex; align-items: center; gap: 0.35rem;">📁 10/15 Assets Done</span>
+          </div>
+        </div>
+
+        <!-- Quick Inbox Widget -->
+        <div class="widget-card" style="background: var(--color-bg-white); padding: 1.5rem; border-radius: 12px; border: 1px solid var(--color-border); box-shadow: var(--shadow-sm); display: flex; flex-direction: column;">
+          <div style="display: flex; justify-content: space-between; margin-bottom: 1rem;">
+            <h3 style="font-size: 1.1rem; color: var(--color-text);" data-orig-text="Recent Inbox">Recent Inbox</h3>
+            <a href="#" style="font-size: 0.8rem; color: var(--color-primary); font-weight: 600;" data-orig-text="View All">View All</a>
+          </div>
+          
+          <div style="flex-grow: 1; display: flex; flex-direction: column; gap: 1rem;">
+            <div style="display: flex; gap: 0.75rem; align-items: flex-start;">
+              <div style="width: 32px; height: 32px; border-radius: 50%; background: #D1FAE5; color: #059669; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 0.8rem; flex-shrink: 0;">S</div>
+              <div>
+                <div style="font-size: 0.85rem; font-weight: 600;">Siska (Skincare Lokal)</div>
+                <p style="font-size: 0.8rem; color: var(--color-text-muted); line-height: 1.4; margin-top: 0.15rem;">"Desain post 1-5 sudah oke, lanjut ke part berikutnya ya!"</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section style="padding: 0;">
+        <h2 style="font-size: 1.5rem; margin-bottom: 1.5rem;" data-orig-text="Recommended Tasks">Recommended Tasks</h2>
+        <!-- Mobile-friendly filter bar -->
+        <div class="mobile-filter-bar">
+          <div class="filter-chip active">All Projects</div>
+          <div class="filter-chip">Marketing</div>
+          <div class="filter-chip">Economics</div>
+          <div class="filter-chip">Design</div>
+          <div class="filter-chip">Engineering</div>
+          <div class="filter-chip">Business Strategy</div>
+          <div class="filter-chip">Data Analytics</div>
+        </div>
+
+        <div class="project-card fade-up visible" data-category="marketing" style="transition-delay: 0.1s;">
+          <div>
+            <div class="tag-text" style="color: var(--color-accent); margin-bottom: 0.35rem;">MARKETING • UMKM SKINCARE LOKAL</div>
+            <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Buat Konten Instagram 1 Bulan</h3>
+            <p style="opacity: 0.8; font-size: 0.9rem; margin-bottom: 0;">Bantu brand skincare lokal menyusun content calendar dan membuat 15 desain post Instagram untuk meningkatkan engagement.</p>
+            <div class="card-meta">
+              <span class="meta-badge"><span class="meta-icon">⏱</span> 2 minggu</span>
+              <span class="meta-badge"><span class="meta-icon">📊</span> Pemula</span>
+              <span class="meta-badge"><span class="meta-icon">💰</span> Rp 100.000</span>
+            </div>
+          </div>
+          <div>
+            <a href="./project-detail.html" class="btn btn-primary" style="padding: 0.5rem 1.25rem; text-decoration: none;">View Details</a>
+          </div>
+        </div>
+
+        <div class="project-card fade-up visible" data-category="economics" style="transition-delay: 0.2s;">
+          <div>
+            <div class="tag-text" style="color: var(--color-primary); margin-bottom: 0.35rem;">ECONOMICS • STARTUP F&B JAKARTA</div>
+            <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Riset Peluang Pasar Minuman Sehat</h3>
+            <p style="opacity: 0.8; font-size: 0.9rem; margin-bottom: 0;">Lakukan survei dan analisis kompetitor untuk brand minuman sehat yang ingin ekspansi ke 3 kota baru di Jawa.</p>
+            <div class="card-meta">
+              <span class="meta-badge"><span class="meta-icon">⏱</span> 2 minggu</span>
+              <span class="meta-badge"><span class="meta-icon">📊</span> Menengah</span>
+              <span class="meta-badge"><span class="meta-icon">💰</span> Rp 150.000</span>
+            </div>
+          </div>
+          <div>
+             <button class="btn btn-primary" style="padding: 0.5rem 1.25rem;">Apply</button>
+          </div>
+        </div>
+
+        <div class="project-card fade-up visible" data-category="design" style="transition-delay: 0.3s;">
+          <div>
+            <div class="tag-text" style="color: #7C3AED; margin-bottom: 0.35rem;">DESIGN • UMKM FASHION BANDUNG</div>
+            <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Desain Katalog Produk Online</h3>
+            <p style="opacity: 0.8; font-size: 0.9rem; margin-bottom: 0;">Buat desain katalog digital 10 halaman untuk brand fashion lokal yang akan dipakai di WhatsApp Business dan Shopee.</p>
+            <div class="card-meta">
+              <span class="meta-badge"><span class="meta-icon">⏱</span> 1 minggu</span>
+              <span class="meta-badge"><span class="meta-icon">📊</span> Pemula</span>
+              <span class="meta-badge"><span class="meta-icon">💰</span> Rp 75.000</span>
+            </div>
+          </div>
+          <div>
+             <button class="btn btn-primary" style="padding: 0.5rem 1.25rem;">Apply</button>
+          </div>
+        </div>
+
+        <div class="project-card fade-up visible" data-category="strategy" style="transition-delay: 0.4s;">
+          <div>
+            <div class="tag-text" style="color: #D97706; margin-bottom: 0.35rem;">BUSINESS STRATEGY • STARTUP EDTECH SURABAYA</div>
+            <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Susun Business Plan untuk Investor</h3>
+            <p style="opacity: 0.8; font-size: 0.9rem; margin-bottom: 0;">Bantu startup edukasi menyusun business plan 10 halaman lengkap dengan proyeksi keuangan untuk pitching ke angel investor.</p>
+            <div class="card-meta">
+              <span class="meta-badge"><span class="meta-icon">⏱</span> 3 minggu</span>
+              <span class="meta-badge"><span class="meta-icon">📊</span> Lanjutan</span>
+              <span class="meta-badge"><span class="meta-icon">💰</span> Rp 250.000</span>
+            </div>
+          </div>
+          <div>
+             <button class="btn btn-primary" style="padding: 0.5rem 1.25rem;">Apply</button>
+          </div>
+        </div>
+
+      </section>
+    </main>
+
+  </div>
+  <script src="./lang.js"></script>
+  <script src="./main.js" type="module"></script>
+</body>
+</html>

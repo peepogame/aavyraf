@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Avyra | Build a Verified Portfolio</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <!-- A. NAVBAR -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="./index.html" style="height: 40px; overflow: hidden; display: flex; align-items: center;">
+        <img src="/public/Avyra__1_-removebg-preview.png" alt="Avyra Logo" style="width: 180px; display: block;">
+      </a>
+      <div class="nav-links">
+        <a href="#features" class="nav-link tag-text">Features</a>
+        <a href="#philosophy" class="nav-link tag-text">Methodology</a>
+        <a href="./marketplace.html" class="nav-link tag-text">Dashboard</a>
+        <a href="./marketplace.html" class="btn btn-primary">Get Started</a>
+        <div class="lang-switcher" style="margin-left: 1.5rem;">
+          <span class="lang-toggle-btn" style="cursor: pointer; color: var(--color-text); font-size: 0.85rem; font-family: var(--font-heading); font-weight: 600;">🇬🇧 English</span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- B. HERO SECTION -->
+  <section class="hero" style="background-image: linear-gradient(rgba(10, 37, 64, 0.85), rgba(10, 37, 64, 0.95)), url('./public/hero_students_collaboration.png'); background-size: cover; background-position: center; background-repeat: no-repeat; padding-top: 10rem; padding-bottom: 8rem;">
+    <div class="container fade-up" style="max-width: 800px; margin: 0 auto; text-align: center;">
+      <span class="section-tag" style="background: none; border: none; padding: 0; color: white;">Empowering Careers Across Every Field</span>
+      <h1 style="color: white;">Work on real projects. Build your career.</h1>
+      <p style="color: rgba(255,255,255,0.85);">Whether you study marketing, economics, design, engineering, or anything in between — access real startup projects, build a verified portfolio, and earn professional validation to jumpstart your career.</p>
+      <div class="hero-btns">
+        <a href="./marketplace.html" class="btn btn-primary" style="background: #0066FF; border: none;">Get Started</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- C. SOCIAL PROOF -->
+  <section class="social-proof fade-up" style="border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border); background: var(--color-bg-white); padding: 3rem 0;">
+    <div class="container flex-center">
+      <div style="display:flex; gap: 4rem; opacity: 0.6; font-family: var(--font-heading); font-weight: 600; text-transform:uppercase; font-size: 0.85rem; flex-wrap: wrap; justify-content: center;">
+        <span>Marketing</span>
+        <span>Economics</span>
+        <span>Engineering</span>
+        <span>Design</span>
+        <span>Business Strategy</span>
+        <span>Data Analytics</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PROJECTS (Transparency) -->
+  <section class="container fade-up" style="padding-top: 2rem;">
+    <div style="text-align: center; max-width: 600px; margin: 0 auto;">
+      <span class="section-tag">Explore Projects</span>
+      <h2>Preview real-world tasks across every field</h2>
+      <p style="color: var(--color-text-muted); line-height: 1.6;">From marketing campaigns to financial analysis — see exactly what you'll work on before you even sign up.</p>
+    </div>
+    
+    <div class="featured-projects-list">
+      <div class="project-card" data-category="marketing">
+        <div>
+          <div class="tag-text" style="color: var(--color-accent); margin-bottom: 0.25rem;">MARKETING</div>
+          <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Buat Konten Instagram 1 Bulan</h3>
+          <p style="opacity: 0.8; font-size: 0.95rem; line-height: 1.5;">Bantu brand skincare lokal menyusun content calendar dan membuat 15 desain post Instagram untuk meningkatkan engagement.</p>
+        </div>
+        <div>
+          <a href="./marketplace.html" class="btn btn-outline" style="padding: 0.5rem 1rem;">View Details</a>
+        </div>
+      </div>
+      
+      <div class="project-card" data-category="economics">
+        <div>
+          <div class="tag-text" style="color: var(--color-primary); margin-bottom: 0.25rem;">ECONOMICS</div>
+          <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Riset Peluang Pasar Minuman Sehat</h3>
+          <p style="opacity: 0.8; font-size: 0.95rem; line-height: 1.5;">Lakukan survei dan analisis kompetitor untuk brand minuman sehat yang ingin ekspansi ke 3 kota baru di Jawa.</p>
+        </div>
+        <div>
+           <a href="./marketplace.html" class="btn btn-outline" style="padding: 0.5rem 1rem;">View Details</a>
+        </div>
+      </div>
+      
+      <div class="project-card" data-category="design">
+        <div>
+          <div class="tag-text" style="color: #7C3AED; margin-bottom: 0.25rem;">DESIGN</div>
+          <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Desain Katalog Produk Online</h3>
+          <p style="opacity: 0.8; font-size: 0.95rem; line-height: 1.5;">Buat desain katalog digital 10 halaman untuk brand fashion lokal yang akan dipakai di WhatsApp Business dan Shopee.</p>
+        </div>
+        <div>
+           <a href="./marketplace.html" class="btn btn-outline" style="padding: 0.5rem 1rem;">View Details</a>
+        </div>
+      </div>
+    </div>
+    
+    <div style="text-align: center; margin-top: 2.5rem;">
+      <a href="./marketplace.html" class="btn btn-primary">View All Projects</a>
+    </div>
+  </section>
+
+  <!-- PHILOSOPHY SECTION -->
+  <section id="philosophy" class="container">
+    <div class="fade-up">
+      <span class="section-tag">Our Philosophy</span>
+      <h2>Gain real experience across every discipline.</h2>
+      
+      <div class="philosophy-grid">
+        <div class="phil-card">
+          <span class="phil-label">Legacy Model</span>
+          <div class="phil-statement" style="text-decoration: line-through; opacity: 0.5;">Pay expensive bootcamps for hypothetical case studies.</div>
+        </div>
+        <div class="phil-card">
+          <span class="phil-label">Avyra Model</span>
+          <div class="phil-statement">Collaborate with real startups to solve genuine business challenges.</div>
+        </div>
+        <div class="phil-card">
+          <span class="phil-label">The Differential</span>
+          <div class="phil-statement" style="color: var(--color-accent); font-family: var(--font-heading);">Genuine Impact. Proven Results.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS SECTION (Humanize the Brand) -->
+  <section class="container fade-up" style="background: var(--color-bg-white); border-radius: 12px; border: 1px solid var(--color-border); padding: 4rem; margin-top: 2rem; margin-bottom: 2rem;">
+    <div style="text-align: center;">
+      <span class="section-tag">Community</span>
+      <h2>Don't just take our word for it</h2>
+    </div>
+    
+    <div class="testimonial-grid">
+      <div class="testimonial-card">
+        <p class="testimonial-quote">"As a marketing student, I never expected to work on a real product launch. Avyra connected me with a startup that needed a go-to-market strategy, and that project alone got me three interview callbacks."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">RP</div>
+          <div class="testimonial-info">
+            <strong>Rania P.</strong>
+            <span>Marketing Associate @ BrandVelocity</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="testimonial-card">
+        <p class="testimonial-quote">"I completed a financial modelling project for a real seed-stage startup through Avyra. Having that on my resume made me stand out from every other econ graduate in my cohort."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar" style="background: var(--color-accent);">DA</div>
+          <div class="testimonial-info">
+            <strong>Dimas A.</strong>
+            <span>Junior Analyst @ Meridian Capital</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- D. FEATURES -->
+  
+  <!-- FEATURE 1 -->
+  <section id="features" class="feature-block container fade-up">
+    <div class="grid-2">
+      <div class="feature-text">
+        <span class="section-tag">Verified Work</span>
+        <h2>Verified Portfolio Assets</h2>
+        <p>No more self-proclaimed skills. Every project — whether it's a marketing plan, financial model, or UX redesign — results in a verified asset proving your capability.</p>
+        <ul style="list-style: none; margin-top: 1.5rem; font-size: 0.95rem; line-height: 1.6;">
+          <li style="margin-bottom: 0.75rem; display: flex; gap: 0.75rem;"><span style="color:var(--color-accent); font-weight:bold;">✓</span> Authenticated project completion records</li>
+          <li style="display: flex; gap: 0.75rem;"><span style="color:var(--color-accent); font-weight:bold;">✓</span> Direct links to accepted deliverables</li>
+        </ul>
+      </div>
+      <div class="shuffler-box">
+        <span class="section-tag" style="color: var(--color-text-muted);">Verification Status</span>
+        <div class="shuffler-value" id="el-shuffler">Validating...</div>
+        <div style="font-size: 0.9rem; font-weight: 500; color: var(--color-text-muted); line-height: 1.5;">
+          STATUS: <span style="color:var(--color-accent); font-weight: 700;">VERIFIED</span><br>
+          FIELD: Marketing Strategy<br>
+          ID: CERT-8F92-A1B4
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- FEATURE 3 -->
+  <section id="protocol" class="feature-block container fade-up">
+    <div class="grid-2">
+      <div class="feature-text">
+        <span class="section-tag">Zero Cost</span>
+        <h2>Accessible Opportunity Pipeline</h2>
+        <p>The standard path limits opportunity by wealth. Avyra opens the project marketplace to students of every background and discipline. You pay zero platform fees to find and build projects.</p>
+        <ul style="list-style: none; margin-top: 1.5rem; font-size: 0.95rem; line-height: 1.6;">
+          <li style="margin-bottom: 0.75rem; display: flex; gap: 0.75rem;"><span style="color:var(--color-accent); font-weight:bold;">✓</span> Uncapped access to project briefs</li>
+          <li style="display: flex; gap: 0.75rem;"><span style="color:var(--color-accent); font-weight:bold;">✓</span> Keep 100% of any direct compensation</li>
+        </ul>
+      </div>
+      <div class="scheduler-box">
+        <div class="schedule-item" data-step="1">
+          <div class="tag-text" style="color: var(--color-primary); margin-bottom: 0.25rem;">STEP 01: SIGN UP</div>
+          <p style="font-size: 0.95rem; color: var(--color-text-muted);">Create your profile. <b>Cost: $0.00</b></p>
+        </div>
+        <div class="schedule-item" data-step="2">
+          <div class="tag-text" style="color: var(--color-primary); margin-bottom: 0.25rem;">STEP 02: DELIVER</div>
+          <p style="font-size: 0.95rem; color: var(--color-text-muted);">Select a project and submit your work. <b>Cost: $0.00</b></p>
+        </div>
+        <div class="schedule-item" data-step="3">
+          <div class="tag-text" style="color: var(--color-accent); margin-bottom: 0.25rem;">STEP 03: VALIDATE</div>
+          <p style="font-size: 0.95rem; color: var(--color-text-muted);">Optional premium expert review for formal endorsement.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container grid-2" style="border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 3rem;">
+      <div>
+        <div style="height: 40px; overflow: hidden; display: flex; align-items: center; margin-bottom: 1rem;">
+          <img src="/public/Avyra__1_-removebg-preview.png" alt="Avyra Logo" style="width: 180px; filter: brightness(0) invert(1); display: block;">
+        </div>
+        <p style="opacity: 0.8; margin-top: 1.5rem; max-width: 300px; line-height: 1.6;">The professional project marketplace for emerging talent.</p>
+      </div>
+      <div style="display: flex; gap: 4rem; font-family: var(--font-heading); font-size: 0.9rem;">
+        <div>
+          <strong style="color: var(--color-bg-white); display: block; margin-bottom: 1.5rem; opacity: 0.5;">PLATFORM</strong>
+          <ul style="list-style: none; opacity: 0.9;">
+            <li style="margin-bottom: 0.75rem;"><a href="#">How it Works</a></li>
+            <li style="margin-bottom: 0.75rem;"><a href="#">Partner Login</a></li>
+          </ul>
+        </div>
+        <div>
+          <strong style="color: var(--color-bg-white); display: block; margin-bottom: 1.5rem; opacity: 0.5;">LEGAL</strong>
+          <ul style="list-style: none; opacity: 0.9;">
+            <li style="margin-bottom: 0.75rem;"><a href="#">Terms of Service</a></li>
+            <li style="margin-bottom: 0.75rem;"><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./lang.js"></script>
+  <script src="./main.js" type="module"></script>
+</body>
+</html>
